@@ -1,0 +1,13 @@
+metric,yolov8n,vs,other,diff,n_higher,p_two_sided
+mAP,0.942 ± 0.006,,,,,
+mAP,,YOLOv8s,0.953 ± 0.010,-0.0106,0.0,0.024
+mAP,,YOLOv8s templates + reader (paper),0.947 ± 0.015,-0.0055,2.0,0.466
+mAP,,DINOv3 templates + reader,0.969 ± 0.008,-0.0274,0.0,0.004
+box_recall,0.984 ± 0.005,,,,,
+box_recall,,YOLOv8s,0.987 ± 0.006,-0.0027,2.0,0.46
+box_recall,,YOLOv8s templates + reader (paper),0.975 ± 0.008,0.0087,4.0,0.115
+box_recall,,DINOv3 templates + reader,0.986 ± 0.004,-0.0016,2.0,0.553
+class_error,0.079 ± 0.017,,,,,
+class_error,,YOLOv8s,0.057 ± 0.014,0.0217,4.0,0.057
+class_error,,YOLOv8s templates + reader (paper),0.062 ± 0.013,0.0167,5.0,0.035
+class_error,,DINOv3 templates + reader,0.044 ± 0.010,0.0347,5.0,0.028

@@ -1,0 +1,16 @@
+{
+ "task": "allsl",
+ "dataset_json": "mtsd_allsl.json",
+ "labels": "labels/allsl.csv",
+ "classes": "labels/allsl_classes.csv",
+ "seed": 3,
+ "heldout_frac": 0.1,
+ "source": "MTSD v2 fully annotated; train and held-out from MTSD train, test = MTSD val",
+ "heldout": "pyramid_ats.heldout_split(mtsd_allsl.json['train'], frac=0.1, seed=3): per image label, items sorted by key, np.random.RandomState(3).permutation, first round(0.1 n) held out",
+ "order": "train / heldout in heldout_split order, test in dataset order; loaded by pyramid_ats.load_splits",
+ "counts": {
+  "train": 3932,
+  "heldout": 436,
+  "test": 646
+ }
+}

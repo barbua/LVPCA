@@ -1,0 +1,356 @@
+{
+ "split": 2,
+ "mode": "all",
+ "n_heldout_cand": 6132,
+ "arms": {
+  "reader": {
+   "0.005": {
+    "tau_img": 0.4956289827823639,
+    "heldout_mAP": 0.953789342622676,
+    "heldout_refinements": 14.064220183486238,
+    "test": {
+     "mAP": 0.9638653973847758,
+     "mAP_frequent": 0.9322628588209941,
+     "mAP_rare": 0.9796666666666667,
+     "box_recall": 0.9836065573770492,
+     "image_error": 0.04643962848297214,
+     "class_error_signal": 0.08359133126934984,
+     "mAP_family": {
+      "round": 0.9344734705864244,
+      "white": 1.0,
+      "yellow": 0.9833333333333334
+     },
+     "refinements_per_image": 14.103715170278639
+    }
+   },
+   "0.01": {
+    "tau_img": 0.4956289827823639,
+    "heldout_mAP": 0.9536858966858968,
+    "heldout_refinements": 7.192660550458716,
+    "test": {
+     "mAP": 0.9638653973847758,
+     "mAP_frequent": 0.9322628588209941,
+     "mAP_rare": 0.9796666666666667,
+     "box_recall": 0.9836065573770492,
+     "image_error": 0.04643962848297214,
+     "class_error_signal": 0.08359133126934984,
+     "mAP_family": {
+      "round": 0.9344734705864244,
+      "white": 1.0,
+      "yellow": 0.9833333333333334
+     },
+     "refinements_per_image": 7.188854489164087
+    }
+   },
+   "0.02": {
+    "tau_img": 0.010544034652411938,
+    "heldout_mAP": 0.9453543012071639,
+    "heldout_refinements": 3.346330275229358,
+    "test": {
+     "mAP": 0.958277532069088,
+     "mAP_frequent": 0.9321659295405971,
+     "mAP_rare": 0.9713333333333335,
+     "box_recall": 0.9808743169398907,
+     "image_error": 0.034055727554179564,
+     "class_error_signal": 0.04953560371517028,
+     "mAP_family": {
+      "round": 0.9344042353861407,
+      "white": 1.0,
+      "yellow": 0.9666666666666668
+     },
+     "refinements_per_image": 3.28328173374613
+    }
+   },
+   "0.05": {
+    "tau_img": 0.010544034652411938,
+    "heldout_mAP": 0.9454121239548386,
+    "heldout_refinements": 1.378440366972477,
+    "test": {
+     "mAP": 0.9428980754719964,
+     "mAP_frequent": 0.9193608930826557,
+     "mAP_rare": 0.9546666666666669,
+     "box_recall": 0.9726775956284153,
+     "image_error": 0.034055727554179564,
+     "class_error_signal": 0.05263157894736842,
+     "mAP_family": {
+      "round": 0.931751287266832,
+      "white": 1.0,
+      "yellow": 0.9242424242424242
+     },
+     "refinements_per_image": 1.411764705882353
+    }
+   },
+   "0.1": {
+    "tau_img": 0.0,
+    "heldout_mAP": 0.941245457288172,
+    "heldout_refinements": 0.9013761467889908,
+    "test": {
+     "mAP": 0.926610440931068,
+     "mAP_frequent": 0.903831322793204,
+     "mAP_rare": 0.9380000000000001,
+     "box_recall": 0.9562841530054644,
+     "image_error": 0.03869969040247678,
+     "class_error_signal": 0.06191950464396285,
+     "mAP_family": {
+      "round": 0.9206587370600808,
+      "white": 1.0,
+      "yellow": 0.890909090909091
+     },
+     "refinements_per_image": 0.8792569659442725
+    }
+   },
+   "0.2": {
+    "tau_img": 0.0,
+    "heldout_mAP": 0.9041834060061207,
+    "heldout_refinements": 0.6811926605504587,
+    "test": {
+     "mAP": 0.901187983102048,
+     "mAP_frequent": 0.8954210921632862,
+     "mAP_rare": 0.9040714285714285,
+     "box_recall": 0.9344262295081968,
+     "image_error": 0.04489164086687306,
+     "class_error_signal": 0.08359133126934984,
+     "mAP_family": {
+      "round": 0.9044473478346294,
+      "white": 0.9107142857142857,
+      "yellow": 0.890909090909091
+     },
+     "refinements_per_image": 0.6455108359133127
+    }
+   }
+  },
+  "reader+prop": {
+   "0.005": {
+    "tau_img": 0.026605209335684776,
+    "heldout_mAP": 0.953789342622676,
+    "heldout_refinements": 14.064220183486238,
+    "test": {
+     "mAP": 0.9644651856165954,
+     "mAP_frequent": 0.9340622235164531,
+     "mAP_rare": 0.9796666666666667,
+     "box_recall": 0.9863387978142076,
+     "image_error": 0.034055727554179564,
+     "class_error_signal": 0.05263157894736842,
+     "mAP_family": {
+      "round": 0.9357587310831808,
+      "white": 1.0,
+      "yellow": 0.9833333333333334
+     },
+     "refinements_per_image": 14.103715170278639
+    }
+   },
+   "0.01": {
+    "tau_img": 0.026605209335684776,
+    "heldout_mAP": 0.9536858966858968,
+    "heldout_refinements": 7.192660550458716,
+    "test": {
+     "mAP": 0.9644651856165954,
+     "mAP_frequent": 0.9340622235164531,
+     "mAP_rare": 0.9796666666666667,
+     "box_recall": 0.9863387978142076,
+     "image_error": 0.034055727554179564,
+     "class_error_signal": 0.05263157894736842,
+     "mAP_family": {
+      "round": 0.9357587310831808,
+      "white": 1.0,
+      "yellow": 0.9833333333333334
+     },
+     "refinements_per_image": 7.188854489164087
+    }
+   },
+   "0.02": {
+    "tau_img": 0.026605209335684776,
+    "heldout_mAP": 0.9453543012071639,
+    "heldout_refinements": 3.346330275229358,
+    "test": {
+     "mAP": 0.9588773203009076,
+     "mAP_frequent": 0.933965294236056,
+     "mAP_rare": 0.9713333333333335,
+     "box_recall": 0.9836065573770492,
+     "image_error": 0.034055727554179564,
+     "class_error_signal": 0.05263157894736842,
+     "mAP_family": {
+      "round": 0.9356894958828972,
+      "white": 1.0,
+      "yellow": 0.9666666666666668
+     },
+     "refinements_per_image": 3.28328173374613
+    }
+   },
+   "0.05": {
+    "tau_img": 0.026605209335684776,
+    "heldout_mAP": 0.9454121239548386,
+    "heldout_refinements": 1.378440366972477,
+    "test": {
+     "mAP": 0.9435169530677364,
+     "mAP_frequent": 0.9212175258698758,
+     "mAP_rare": 0.9546666666666669,
+     "box_recall": 0.9754098360655737,
+     "image_error": 0.034055727554179564,
+     "class_error_signal": 0.05572755417956656,
+     "mAP_family": {
+      "round": 0.9330774535434178,
+      "white": 1.0,
+      "yellow": 0.9242424242424242
+     },
+     "refinements_per_image": 1.411764705882353
+    }
+   },
+   "0.1": {
+    "tau_img": 0.026605209335684776,
+    "heldout_mAP": 0.941245457288172,
+    "heldout_refinements": 0.9013761467889908,
+    "test": {
+     "mAP": 0.9272283516033266,
+     "mAP_frequent": 0.9056850548099795,
+     "mAP_rare": 0.9380000000000001,
+     "box_recall": 0.9590163934426229,
+     "image_error": 0.03869969040247678,
+     "class_error_signal": 0.06501547987616099,
+     "mAP_family": {
+      "round": 0.9219828313577775,
+      "white": 1.0,
+      "yellow": 0.890909090909091
+     },
+     "refinements_per_image": 0.8792569659442725
+    }
+   },
+   "0.2": {
+    "tau_img": 0.0,
+    "heldout_mAP": 0.9041834060061207,
+    "heldout_refinements": 0.6811926605504587,
+    "test": {
+     "mAP": 0.9018292485581282,
+     "mAP_frequent": 0.8973448885315272,
+     "mAP_rare": 0.9040714285714285,
+     "box_recall": 0.9371584699453552,
+     "image_error": 0.04489164086687306,
+     "class_error_signal": 0.08359133126934984,
+     "mAP_family": {
+      "round": 0.9058214880976585,
+      "white": 0.9107142857142857,
+      "yellow": 0.890909090909091
+     },
+     "refinements_per_image": 0.6455108359133127
+    }
+   }
+  },
+  "full": {
+   "0.005": {
+    "tau_img": 0.33971258997917175,
+    "heldout_mAP": 0.9522175751737156,
+    "heldout_refinements": 14.064220183486238,
+    "test": {
+     "mAP": 0.9639205449539486,
+     "mAP_frequent": 0.9324283015285125,
+     "mAP_rare": 0.9796666666666667,
+     "box_recall": 0.9836065573770492,
+     "image_error": 0.04024767801857585,
+     "class_error_signal": 0.07120743034055728,
+     "mAP_family": {
+      "round": 0.9345916439489373,
+      "white": 1.0,
+      "yellow": 0.9833333333333334
+     },
+     "refinements_per_image": 14.103715170278639
+    }
+   },
+   "0.01": {
+    "tau_img": 0.33971258997917175,
+    "heldout_mAP": 0.9520429379376749,
+    "heldout_refinements": 7.192660550458716,
+    "test": {
+     "mAP": 0.9639086741087444,
+     "mAP_frequent": 0.9323926889928998,
+     "mAP_rare": 0.9796666666666667,
+     "box_recall": 0.9836065573770492,
+     "image_error": 0.04024767801857585,
+     "class_error_signal": 0.07120743034055728,
+     "mAP_family": {
+      "round": 0.9345662064234999,
+      "white": 1.0,
+      "yellow": 0.9833333333333334
+     },
+     "refinements_per_image": 7.188854489164087
+    }
+   },
+   "0.02": {
+    "tau_img": 0.33971258997917175,
+    "heldout_mAP": 0.9437587582958316,
+    "heldout_refinements": 3.346330275229358,
+    "test": {
+     "mAP": 0.9585266885802999,
+     "mAP_frequent": 0.932913399074233,
+     "mAP_rare": 0.9713333333333335,
+     "box_recall": 0.9808743169398907,
+     "image_error": 0.04024767801857585,
+     "class_error_signal": 0.07120743034055728,
+     "mAP_family": {
+      "round": 0.9349381421958807,
+      "white": 1.0,
+      "yellow": 0.9666666666666668
+     },
+     "refinements_per_image": 3.28328173374613
+    }
+   },
+   "0.05": {
+    "tau_img": 0.0,
+    "heldout_mAP": 0.9437916253398803,
+    "heldout_refinements": 1.378440366972477,
+    "test": {
+     "mAP": 0.9419333416076283,
+     "mAP_frequent": 0.9164666914895511,
+     "mAP_rare": 0.9546666666666669,
+     "box_recall": 0.9699453551912568,
+     "image_error": 0.034055727554179564,
+     "class_error_signal": 0.05263157894736842,
+     "mAP_family": {
+      "round": 0.9296840004146144,
+      "white": 1.0,
+      "yellow": 0.9242424242424242
+     },
+     "refinements_per_image": 1.411764705882353
+    }
+   },
+   "0.1": {
+    "tau_img": 0.0,
+    "heldout_mAP": 0.9396249586732136,
+    "heldout_refinements": 0.9013761467889908,
+    "test": {
+     "mAP": 0.9254613703483313,
+     "mAP_frequent": 0.9003841110449938,
+     "mAP_rare": 0.9380000000000001,
+     "box_recall": 0.953551912568306,
+     "image_error": 0.03869969040247678,
+     "class_error_signal": 0.06191950464396285,
+     "mAP_family": {
+      "round": 0.9181964429542163,
+      "white": 1.0,
+      "yellow": 0.890909090909091
+     },
+     "refinements_per_image": 0.8792569659442725
+    }
+   },
+   "0.2": {
+    "tau_img": 0.0,
+    "heldout_mAP": 0.9025629073911623,
+    "heldout_refinements": 0.6811926605504587,
+    "test": {
+     "mAP": 0.8999865293860536,
+     "mAP_frequent": 0.8918167310153036,
+     "mAP_rare": 0.9040714285714285,
+     "box_recall": 0.9316939890710383,
+     "image_error": 0.04489164086687306,
+     "class_error_signal": 0.08359133126934984,
+     "mAP_family": {
+      "round": 0.9018728041574989,
+      "white": 0.9107142857142857,
+      "yellow": 0.890909090909091
+     },
+     "refinements_per_image": 0.6455108359133127
+    }
+   }
+  }
+ },
+ "reader": "yd"
+}

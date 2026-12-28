@@ -1,0 +1,6 @@
+split,seed,fit_signs,fit_images,val_signs,val_images,heldout_signs,heldout_images,test_signs,test_images
+0,0,597,537,64,60,166,150,116,108
+1,1,592,537,69,60,166,150,116,108
+2,2,597,538,65,60,165,149,116,108
+3,3,597,538,65,60,165,149,116,108
+4,4,597,538,65,60,165,149,116,108

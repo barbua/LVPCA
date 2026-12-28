@@ -1,0 +1,221 @@
+{
+ "run": "runs/yolov8s0",
+ "model": "yolov8s",
+ "seed": 0,
+ "splits": "splits/allsl_seed0",
+ "selection": [
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch10.pt",
+   "epoch": 11,
+   "heldout_mAP": 0.646422475681198
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch20.pt",
+   "epoch": 21,
+   "heldout_mAP": 0.8859018277182128
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch30.pt",
+   "epoch": 31,
+   "heldout_mAP": 0.9389440533523469
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch40.pt",
+   "epoch": 41,
+   "heldout_mAP": 0.9213689818429491
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch50.pt",
+   "epoch": 51,
+   "heldout_mAP": 0.9332360135855583
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch60.pt",
+   "epoch": 61,
+   "heldout_mAP": 0.951393918020827
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch70.pt",
+   "epoch": 71,
+   "heldout_mAP": 0.9542139408222388
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch80.pt",
+   "epoch": 81,
+   "heldout_mAP": 0.9354985398227978
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch90.pt",
+   "epoch": 91,
+   "heldout_mAP": 0.9365519692331287
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch100.pt",
+   "epoch": 101,
+   "heldout_mAP": 0.9472920285118354
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch110.pt",
+   "epoch": 111,
+   "heldout_mAP": 0.9515007573457964
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch120.pt",
+   "epoch": 121,
+   "heldout_mAP": 0.9499275414552482
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch130.pt",
+   "epoch": 131,
+   "heldout_mAP": 0.9485321699905034
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/epoch140.pt",
+   "epoch": 141,
+   "heldout_mAP": 0.9419943450281989
+  },
+  {
+   "checkpoint": "runs/yolov8s0/weights/last.pt",
+   "epoch": 150,
+   "heldout_mAP": 0.9447445074301262
+  }
+ ],
+ "checkpoint": "runs/yolov8s0/weights/epoch70.pt",
+ "epoch": 71,
+ "params": 11147210,
+ "tau": 0.4242973327636719,
+ "heldout_mAP": 0.9542139408222388,
+ "heldout_image_error": 0.04357798165137615,
+ "mAP": 0.9615491823004946,
+ "mAP_frequent": 0.9395999278538646,
+ "mAP_rare": 0.9725238095238096,
+ "AP_per_class": {
+  "regulatory--maximum-speed-limit-40--g1": 0.9686409088369874,
+  "regulatory--maximum-speed-limit-30--g1": 0.989513015319467,
+  "regulatory--maximum-speed-limit-50--g1": 0.9974262340288629,
+  "regulatory--maximum-speed-limit-60--g1": 0.9399038461538461,
+  "regulatory--maximum-speed-limit-80--g1": 0.8999999999999999,
+  "regulatory--maximum-speed-limit-20--g1": 0.8461538461538461,
+  "regulatory--maximum-speed-limit-70--g1": 1.0,
+  "regulatory--maximum-speed-limit-90--g1": 0.992822966507177,
+  "regulatory--maximum-speed-limit-25--g2": 1.0,
+  "regulatory--maximum-speed-limit-100--g1": 0.8571428571428571,
+  "complementary--maximum-speed-limit-45--g1": 1.0,
+  "complementary--maximum-speed-limit-35--g1": 1.0,
+  "complementary--maximum-speed-limit-15--g1": 1.0,
+  "complementary--maximum-speed-limit-30--g1": 1.0,
+  "complementary--maximum-speed-limit-20--g1": 1.0,
+  "regulatory--maximum-speed-limit-35--g2": 1.0,
+  "regulatory--maximum-speed-limit-55--g2": 1.0,
+  "regulatory--maximum-speed-limit-120--g1": 0.7142857142857143,
+  "complementary--maximum-speed-limit-25--g1": 1.0,
+  "complementary--maximum-speed-limit-70--g1": 0.9761904761904762,
+  "regulatory--maximum-speed-limit-100--g3": 1.0,
+  "regulatory--maximum-speed-limit-110--g1": 1.0,
+  "complementary--maximum-speed-limit-55--g1": 1.0,
+  "regulatory--maximum-speed-limit-30--g3": 1.0,
+  "regulatory--maximum-speed-limit-10--g1": 1.0,
+  "regulatory--maximum-speed-limit-40--g3": 1.0,
+  "regulatory--maximum-speed-limit-5--g1": 0.9028571428571428,
+  "complementary--maximum-speed-limit-75--g1": 1.0,
+  "complementary--maximum-speed-limit-40--g1": 1.0,
+  "regulatory--maximum-speed-limit-led-100--g1": 0.7615384615384615
+ },
+ "bands": {
+  "<28": {
+   "n_gt": 103.0,
+   "mAP": 0.8842752586906029,
+   "recall_at_tau": 0.8446601941747572
+  },
+  "28-40": {
+   "n_gt": 120.0,
+   "mAP": 0.9943365201232334,
+   "recall_at_tau": 0.9583333333333334
+  },
+  "40-55": {
+   "n_gt": 66.0,
+   "mAP": 0.9794871794871794,
+   "recall_at_tau": 0.9393939393939394
+  },
+  ">=55": {
+   "n_gt": 77.0,
+   "mAP": 0.9998249299719888,
+   "recall_at_tau": 0.987012987012987
+  }
+ },
+ "box_recall": 0.994535519125683,
+ "image_error": 0.04489164086687306,
+ "presence_error": 0.02786377708978328,
+ "class_error_signal": 0.07120743034055728,
+ "init": {
+  "init": "weights/yolo/yolov8s.pt",
+  "transferred": "all except the 80-class head"
+ },
+ "confusions_top": [
+  [
+   "regulatory--maximum-speed-limit-40--g1",
+   "regulatory--maximum-speed-limit-60--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-50--g1",
+   "regulatory--maximum-speed-limit-40--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-120--g1",
+   "regulatory--maximum-speed-limit-30--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-80--g1",
+   "regulatory--maximum-speed-limit-60--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-120--g1",
+   "regulatory--maximum-speed-limit-100--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-20--g1",
+   "regulatory--maximum-speed-limit-30--g1",
+   1
+  ],
+  [
+   "complementary--maximum-speed-limit-70--g1",
+   "regulatory--maximum-speed-limit-100--g3",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-50--g1",
+   "regulatory--maximum-speed-limit-90--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-10--g1",
+   "regulatory--maximum-speed-limit-110--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-100--g1",
+   "regulatory--maximum-speed-limit-60--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-80--g1",
+   "regulatory--maximum-speed-limit-5--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-20--g1",
+   "regulatory--maximum-speed-limit-30--g3",
+   1
+  ]
+ ],
+ "gt_matched": 364,
+ "n_confusions": 13,
+ "protocol": "A YOLO checkpoint (Ultralytics, EMA weights) is wrapped in the detect() interface of the other detectors, so that\npyramid_det.evaluate computes every metric with the same code: images are the 960x1280 letterboxed RGB images\n(no resize: 960 and 1280 are multiples of the stride 32), scores below 0.01 are dropped, class-wise NMS at IoU 0.5,\nat most 100 detections, VOC all-point AP at IoU 0.5 with detections on ignore regions dropped.",
+ "ms_per_image": 11.32059097290039,
+ "ms_per_image_fp16": 12.32147216796875
+}

@@ -1,0 +1,184 @@
+{
+ "run": "runs/yolov8s_sp2",
+ "model": "yolov8s",
+ "seed": 0,
+ "splits": "splits/allsl_seed2",
+ "selection": [
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch10.pt",
+   "epoch": 11,
+   "heldout_mAP": 0.7198630270431569
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch20.pt",
+   "epoch": 21,
+   "heldout_mAP": 0.8646553843419876
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch30.pt",
+   "epoch": 31,
+   "heldout_mAP": 0.9066343804834527
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch40.pt",
+   "epoch": 41,
+   "heldout_mAP": 0.8989633746802687
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch50.pt",
+   "epoch": 51,
+   "heldout_mAP": 0.8687482027753678
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch60.pt",
+   "epoch": 61,
+   "heldout_mAP": 0.9124958607433226
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch70.pt",
+   "epoch": 71,
+   "heldout_mAP": 0.8780155530184712
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch80.pt",
+   "epoch": 81,
+   "heldout_mAP": 0.8839593344005829
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch90.pt",
+   "epoch": 91,
+   "heldout_mAP": 0.9039069216483371
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch100.pt",
+   "epoch": 101,
+   "heldout_mAP": 0.9167708665901615
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch110.pt",
+   "epoch": 111,
+   "heldout_mAP": 0.8928382592065905
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch120.pt",
+   "epoch": 121,
+   "heldout_mAP": 0.908863099858475
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch130.pt",
+   "epoch": 131,
+   "heldout_mAP": 0.9171728785766224
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/epoch140.pt",
+   "epoch": 141,
+   "heldout_mAP": 0.8909422704896515
+  },
+  {
+   "checkpoint": "runs/yolov8s_sp2/weights/last.pt",
+   "epoch": 150,
+   "heldout_mAP": 0.9153265777366052
+  }
+ ],
+ "checkpoint": "runs/yolov8s_sp2/weights/epoch130.pt",
+ "epoch": 131,
+ "params": 11147210,
+ "tau": 0.22450625896453857,
+ "heldout_mAP": 0.9171728785766224,
+ "heldout_image_error": 0.03669724770642202,
+ "mAP": 0.9581321827859777,
+ "mAP_frequent": 0.956301310262695,
+ "mAP_rare": 0.959047619047619,
+ "AP_per_class": {
+  "regulatory--maximum-speed-limit-40--g1": 0.9668241737107479,
+  "regulatory--maximum-speed-limit-30--g1": 0.9944444444444445,
+  "regulatory--maximum-speed-limit-50--g1": 1.0,
+  "regulatory--maximum-speed-limit-60--g1": 0.937904687904688,
+  "regulatory--maximum-speed-limit-80--g1": 0.9276859504132233,
+  "regulatory--maximum-speed-limit-20--g1": 0.8461538461538461,
+  "regulatory--maximum-speed-limit-70--g1": 1.0,
+  "regulatory--maximum-speed-limit-90--g1": 1.0,
+  "regulatory--maximum-speed-limit-25--g2": 1.0,
+  "regulatory--maximum-speed-limit-100--g1": 0.8571428571428571,
+  "complementary--maximum-speed-limit-45--g1": 1.0,
+  "complementary--maximum-speed-limit-35--g1": 1.0,
+  "complementary--maximum-speed-limit-15--g1": 1.0,
+  "complementary--maximum-speed-limit-30--g1": 1.0,
+  "complementary--maximum-speed-limit-20--g1": 1.0,
+  "regulatory--maximum-speed-limit-35--g2": 1.0,
+  "regulatory--maximum-speed-limit-55--g2": 1.0,
+  "regulatory--maximum-speed-limit-120--g1": 0.8571428571428571,
+  "complementary--maximum-speed-limit-25--g1": 1.0,
+  "complementary--maximum-speed-limit-70--g1": 1.0,
+  "regulatory--maximum-speed-limit-100--g3": 1.0,
+  "regulatory--maximum-speed-limit-110--g1": 1.0,
+  "complementary--maximum-speed-limit-55--g1": 0.8333333333333334,
+  "regulatory--maximum-speed-limit-30--g3": 1.0,
+  "regulatory--maximum-speed-limit-10--g1": 0.8333333333333333,
+  "regulatory--maximum-speed-limit-40--g3": 1.0,
+  "regulatory--maximum-speed-limit-5--g1": 0.8,
+  "complementary--maximum-speed-limit-75--g1": 1.0,
+  "complementary--maximum-speed-limit-40--g1": 1.0,
+  "regulatory--maximum-speed-limit-led-100--g1": 0.89
+ },
+ "bands": {
+  "<28": {
+   "n_gt": 103.0,
+   "mAP": 0.9247802569303585,
+   "recall_at_tau": 0.912621359223301
+  },
+  "28-40": {
+   "n_gt": 120.0,
+   "mAP": 0.9965443053678348,
+   "recall_at_tau": 0.9916666666666667
+  },
+  "40-55": {
+   "n_gt": 66.0,
+   "mAP": 0.9794871794871794,
+   "recall_at_tau": 0.9696969696969697
+  },
+  ">=55": {
+   "n_gt": 77.0,
+   "mAP": 0.9761904761904762,
+   "recall_at_tau": 0.987012987012987
+  }
+ },
+ "box_recall": 0.9836065573770492,
+ "image_error": 0.032507739938080496,
+ "presence_error": 0.021671826625386997,
+ "class_error_signal": 0.04024767801857585,
+ "init": {
+  "init": "weights/yolo/yolov8s.pt",
+  "transferred": "all except the 80-class head"
+ },
+ "confusions_top": [
+  [
+   "regulatory--maximum-speed-limit-120--g1",
+   "regulatory--maximum-speed-limit-10--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-20--g1",
+   "regulatory--maximum-speed-limit-30--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-10--g1",
+   "regulatory--maximum-speed-limit-110--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-80--g1",
+   "regulatory--maximum-speed-limit-60--g1",
+   1
+  ],
+  [
+   "regulatory--maximum-speed-limit-60--g1",
+   "regulatory--maximum-speed-limit-40--g1",
+   1
+  ]
+ ],
+ "gt_matched": 360,
+ "n_confusions": 5,
+ "protocol": "A YOLO checkpoint (Ultralytics, EMA weights) is wrapped in the detect() interface of the other detectors, so that\npyramid_det.evaluate computes every metric with the same code: images are the 960x1280 letterboxed RGB images\n(no resize: 960 and 1280 are multiples of the stride 32), scores below 0.01 are dropped, class-wise NMS at IoU 0.5,\nat most 100 detections, VOC all-point AP at IoU 0.5 with detections on ignore regions dropped."
+}

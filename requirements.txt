@@ -1,0 +1,10 @@
+# Versions used for the paper (Python 3.14, Windows 11, NVIDIA RTX 5080 Laptop GPU).
+# Install PyTorch for your CUDA version first, see https://pytorch.org (the paper used torch 2.14.1+cu132, torchvision 0.29.1+cu132).
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.18.1
+matplotlib==3.11.0
+pillow==12.3.0
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.222
