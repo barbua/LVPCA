@@ -5,6 +5,7 @@ authors:
   - family-names: Barbu
     given-names: Adrian
 repository-code: "https://github.com/barbua/LVPCA"
+license: AGPL-3.0-only
 preferred-citation:
   type: article
   title: "The Self-Aligning Template: A Case for Preprocessing on the Camera Sensor"

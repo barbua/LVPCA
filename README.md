@@ -120,8 +120,12 @@ The scripts expect the runs of partition 0 to be named `yolov8s0` and `yolov8s_f
 
 **Other detector rows and checks** (in `detector/`):
 
-- Trunk fine-tuned on the signs (Table 4, "Fine-tuned with the proposal heads"): for each partition `python train_props.py K` and `python train_heads.py K`; then `python queue_p2.py props jitter`, `python queue_p3.py props`, `python queue_p4.py templates --workers 1`, `python queue_p4.py detector`. The table's 3-iteration result comes from `iters_greedy.py` and `iters_eval.py` with `ITERS_ROOT=tmpl30_yolo_p4 ITERS_PROPS=props_p3 PROP_RUNS=props_runs_h`, stored in `itp4/`. Running it again with `run_checks.py tuned` gives a mean mAP of 0.940 instead of 0.942.
+- Trunk fine-tuned on the signs (Table 4, "fine-tuned trunk"): for each partition `python train_props.py K` and `python train_heads.py K`; then `python queue_p2.py props jitter`, `python queue_p3.py props`, `python queue_p4.py templates --workers 1`, `python queue_p4.py detector`. The table's 3-iteration result comes from `iters_greedy.py` and `iters_eval.py` with `ITERS_ROOT=tmpl30_yolo_p4 ITERS_PROPS=props_p3 PROP_RUNS=props_runs_h`, stored in `itp4/`. Running it again with `run_checks.py tuned` gives a mean mAP of 0.940 instead of 0.942.
 - Crops cut from the 960x1280 frame instead of the full-resolution image: `run_checks.py frame` (sets `TMPL30_FRAME=1`).
+
+## License
+
+The code in this repository is released under the GNU Affero General Public License v3.0 (see `LICENSE`), except `mclvs/ats_torch/`, which is under the MIT license (see `mclvs/ats_torch/LICENSE`).
 
 ## Licenses of the material used
 
